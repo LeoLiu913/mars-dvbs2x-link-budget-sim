@@ -1,0 +1,16 @@
+# Third-party MathWorks copyrighted example helpers & LDPC matrices (do not redistribute)
+HelperDVBS2*.m
+dvbs2xLDPCParityMatrices.mat
+external/mathworks_helpers/
+
+# MATLAB auto-backups & generated simulation artifacts
+*.asv
+*.mat
+*.fig
+*.mex*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.~lock.*
+*.swp
